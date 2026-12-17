@@ -45,16 +45,7 @@ source venv/bin/activate        # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-### 2. Configure your `.env` file
-```env
-BOT_TOKEN=your_telegram_bot_token
-DATABASE_URL=postgresql://user:password@host:5432/lockin90
-GROUP_CHAT_ID=-1001234567890
-DAILY_LOGS_TOPIC_ID=123
-GENERAL_TOPIC_ID=456
-CHALLENGE_START_DATE=2026-06-29
-ADMIN_TELEGRAM_ID=your_telegram_id
-```
+
 
 ### 3. Set up a local PostgreSQL database
 ```bash
